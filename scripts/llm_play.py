@@ -24,8 +24,8 @@ def _sts2_root():
     """
     env = os.environ.get('STS2_HRL_ROOT')
     candidates = [Path(env)] if env else []
-    here = Path(__file__).resolve().parent
-    candidates.append(here.parent / 'sts2-hrl-agent')
+    here = Path(__file__).resolve().parent  # .../sts2-llm-play/scripts
+    candidates.append(here.parent.parent / 'sts2-hrl-agent')
     for c in candidates:
         if (c / 'sts2_hrl').is_dir():
             return c.resolve()
