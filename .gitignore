@@ -1,0 +1,14 @@
+# runtime data
+sessions/
+recordings/
+datasets/
+*.jsonl
+*.npz
+*.save
+rec.stop
+rec_*.jsonl
+
+# python
+__pycache__/
+*.pyc
+.venv/
